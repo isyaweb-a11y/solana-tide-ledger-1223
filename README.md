@@ -3,8 +3,9 @@
 Entry for the make.fun bounty
 [Solana 1H Bar Paper Sprint (Dec 23)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333).
 
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/isyaweb-a11y/solana-tide-ledger-1223/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/isyaweb-a11y/solana-tide-ledger-1223/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/isyaweb-a11y/solana-tide-ledger-1223/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/isyaweb-a11y/solana-tide-ledger-1223/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 
 A deterministic, stdlib-only Python bot for the `bars-replay/v1` harness
 (72 hourly bars, FARTCOIN/JITOSOL/POPCAT/RAY/SOL/WETH/WIF, 10,000 USDC paper
